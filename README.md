@@ -34,6 +34,7 @@
 - [thealiraza2/CapShorts](https://github.com/thealiraza2/CapShorts) - ★ 20+ · MIT · 2026-09 — ⚡ The Free, Open-Source AI Video Editor & Auto Subtitle Suite. Local-first alternative to Opus Clip & Submagic with word-accurate speech-to-text, 100+ viral presets, and 1-click shorts clipping.
 - [nicolaigaina/ai-video-captions](https://github.com/nicolaigaina/ai-video-captions) - ★ 70+ · MIT · 2026-03 — Free, open-source AI video caption generator. Add trending animated subtitles to any video — 6 styles (Hormozi, MrBeast, Karaoke), word-level animation, 100+ languages. Powered by Whisper + FFmpeg. Self-hosted with Docker.
 - [neutral-Stage/remotion-captioneer](https://github.com/neutral-Stage/remotion-captioneer) - ★ 20 · MIT · 2026-10 — Drop-in animated captions for Remotion. Audio to word-level synced subtitle components.
+- [Yang-YTY123/asr-transcriber](https://github.com/Yang-YTY123/asr-transcriber) - ★ 2+ · MIT · 2026-12 — Windows desktop app that turns audio/video into SRT with Qwen3-ASR or faster-whisper, fully offline.
 
 ## Clipping and shorts
 
