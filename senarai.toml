@@ -157,6 +157,7 @@ kecuali = [
   "jdepoix/youtube-transcript-api",
   "JGRFW/comfyui-AICG3D",
   "jianfch/stable-ts",
+  "Jiiinww/fifi-video",
   "jirotubuyaki/FlowerJS",
   "jnMetaCode/ai-shortfilm-prompts",
   "Joensw/Reddit-Shorts-Bot",
@@ -198,6 +199,7 @@ kecuali = [
   "lsyncd/lsyncd",
   "lukasz-madon/awesome-remote-job",
   "m-bain/whisperX",
+  "MacTian/AI-SOP",
   "Mars-1438/indextts2-longform-workbench",
   "matthew-asuncion/Fast-YouTube-to-MP3-Converter-API",
   "menyifang/MIMO",
@@ -256,6 +258,7 @@ kecuali = [
   "ptjaworski/igplus-extension",
   "Purfview/IMDb-Scout-Mod",
   "Purfview/whisper-standalone-win",
+  "qianqiucn/Chiakis-video-skill",
   "qwqcode/SubRenamer",
   "Rabornkraken/browser2api",
   "ramtinak/InstagramApiSharp",
@@ -276,6 +279,7 @@ kecuali = [
   "SamurAIGPT/revideo",
   "SamurAIGPT/Seedance-2.5-API",
   "sanusanth/c-basic-programs",
+  "sasateguh/awesome-ai-video-for-creators",
   "sasharun/awesome-faceless",
   "scraed/LanPaint",
   "Sedlacek-Solutions/SwiftUI-Stories",
@@ -1709,6 +1713,30 @@ kategori = "klip"
 [[entri]]
 repo = "Aashish-po/clip-grid"
 kategori = "klip"
+
+[[entri]]
+repo = "atharv01h/Stickman-Studio"
+kategori = "jana"
+
+[[entri]]
+repo = "mzu-2410z/yt-automation"
+kategori = "jana"
+
+[[entri]]
+repo = "Vibha-Ramprakash/remotion-cinematic-skill"
+kategori = "berprogram"
+
+[[entri]]
+repo = "mackswendhell/motion-code"
+kategori = "berprogram"
+
+[[entri]]
+repo = "ghost1412/shortsflow"
+kategori = "klip"
+
+[[entri]]
+repo = "Vishnu-tppr/Camouflage-AI"
+kategori = "automasi"
 
 [[entri]]
 repo = "thealiraza2/CapShorts"
