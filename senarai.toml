@@ -16,6 +16,7 @@ kecuali = [
   "AcademySoftwareFoundation/OpenTimelineIO",
   "adityaarsharma/youtube-marketing-skills",
   "adityayaduvanshi/awwwards-website-1",
+  "Aethersailor/Custom_OpenClash_Rules",
   "agan-j/xiaoniu",
   "Agions/dramaxis",
   "ai-boost/awesome-image-video-prompts",
@@ -33,6 +34,7 @@ kecuali = [
   "Andrews54757/FastStream",
   "angular-rust/ux-animate",
   "Anil-matcha/open-genjutsu",
+  "Anil-matcha/Seedance-3-API",
   "anonfaded/FadCam",
   "ansible/ansible",
   "antonio-orionus/Arroxy",
@@ -54,6 +56,7 @@ kecuali = [
   "blixvip/NullMotion",
   "BlommeJan/Manim-Motion",
   "bman46/InstagramEmbedDiscordBot",
+  "BobClawblaw/torqwave",
   "Bomx/OpenVideo",
   "bquenin/interpreter",
   "brave-plum-co/leonardo-ai-desktop",
@@ -71,6 +74,7 @@ kecuali = [
   "chengyi-ai/native-subtitle-quote-image",
   "ChenHsing/Awesome-Video-Diffusion-Models",
   "ChenShuo2004/cs-board",
+  "chenwr727/ShortDeck",
   "ChenyangQiQi/FateZero",
   "chidiwilliams/buzz",
   "code-charity/youtube",
@@ -86,7 +90,9 @@ kecuali = [
   "denizsafak/abogen",
   "derek-zhuolin/motion-skill",
   "developers-cosmos/Mimasa",
+  "diaaothman5/ai-youtube-shorts-generator",
   "diezo/Ensta",
+  "digitalsamba/agent-video-toolkit",
   "dlazy-ai/ai-product-video",
   "Doubiiu/MotionCanvas",
   "DualSubs/Universal",
@@ -108,6 +114,7 @@ kecuali = [
   "firezone/firezone",
   "Flagsmith/flagsmith",
   "fly7632785/basketball-highlight-editor",
+  "frankxai/awesome-motion-design-agent-skills",
   "FreeRDP/FreeRDP",
   "FrostLawyerNode/filmora-video",
   "getopenscreen/openscreen",
@@ -154,6 +161,7 @@ kecuali = [
   "jnMetaCode/ai-shortfilm-prompts",
   "Joensw/Reddit-Shorts-Bot",
   "joeseesun/opus-video-prompts",
+  "John201-del/phrasesplice",
   "joinloops/loops-server",
   "JollyToday/GhostCut_Remake_Video",
   "jpillora/cloud-torrent",
@@ -175,6 +183,7 @@ kecuali = [
   "KonstantinKai/reelkit",
   "kunkundi/crossdesk",
   "laoma528/awesome-zhuiju-free",
+  "leaf7684/windows-modern-media-player",
   "LearnPrompt/awesome-seedance",
   "LejejaFen94/ai-subtitle-gen",
   "Leonxlnx/motion-recreation",
@@ -182,8 +191,10 @@ kecuali = [
   "libass/libass",
   "liuhaisi2026212-maker/motion-palette-15",
   "liuzhao1225/YouDub-Desktop",
+  "lixiaoxiao9888-create/manju-laoli-skill",
   "liyue-aigc/seedance-2-5-video-director",
   "liyupi/ai-promo-video-maker",
+  "long-craft-data/opus-clip-pro-2026",
   "lsyncd/lsyncd",
   "lukasz-madon/awesome-remote-job",
   "m-bain/whisperX",
@@ -193,6 +204,7 @@ kecuali = [
   "michaelkolesidis/cherry-charm",
   "microsoft/garnet",
   "mifi/lossless-cut",
+  "minaboshra933-stack/capcut-pro-lebelin-video-editor",
   "Minireel/HGhub",
   "mockoon/mockoon",
   "mografy/mografy",
@@ -200,6 +212,7 @@ kecuali = [
   "motion-canvas/examples",
   "motion-canvas/exporters",
   "motion-canvas/motion-canvas.github.io",
+  "mouhaa221/supoclip-gateway-whisper",
   "mozilla/sccache",
   "Mr-Comand/youtube-shorts-remover-tampermonkey",
   "mraddy-arch/tube-assistant",
@@ -238,6 +251,7 @@ kecuali = [
   "plemeri/transparent-background",
   "pluja/anysub",
   "podman-container-tools/skopeo",
+  "preparaiabhcentro-dev/tube-ai-assistant",
   "psviderski/unregistry",
   "ptjaworski/igplus-extension",
   "Purfview/IMDb-Scout-Mod",
@@ -245,6 +259,7 @@ kecuali = [
   "qwqcode/SubRenamer",
   "Rabornkraken/browser2api",
   "ramtinak/InstagramApiSharp",
+  "rany2/edge-tts",
   "raojiacui/prompt-lens",
   "rbayuokt/expo-infinite-media",
   "ReallyGood/js-motion-detection",
@@ -265,6 +280,7 @@ kecuali = [
   "scraed/LanPaint",
   "Sedlacek-Solutions/SwiftUI-Stories",
   "select2/select2",
+  "SerenaMugua/news-documentary-video-skill",
   "sergebulaev/instagram-skills",
   "sergebulaev/youtube-skills",
   "shijue-aid/aid-studio",
@@ -308,6 +324,7 @@ kecuali = [
   "xixihhhh/clipforge",
   "xixihhhh/hotclip",
   "xuanyustudio/LocalMiniDrama",
+  "xuliang2024/video-watermark-remover",
   "yanirs/established-remote",
   "YaoFANGUK/video-subtitle-extractor",
   "YaoFANGUK/video-subtitle-remover",
@@ -319,6 +336,7 @@ kecuali = [
   "ynshung/better-yt-shorts",
   "YouG-o/YouTube-No-Translation",
   "YouMind-OpenLab/awesome-seedance-2-prompts",
+  "Younes90-90/tiktok-creator-scraper",
   "Youngcooper626/Descript-Edit-AI-Transcriptor",
   "yuxino/Mimi",
   "zackees/transcribe-anything",
@@ -774,6 +792,14 @@ kategori = "berprogram"
 
 [[entri]]
 repo = "haidrrrry/claude-remotion-skill"
+kategori = "berprogram"
+
+[[entri]]
+repo = "mromidev/claude-animated-shorts"
+kategori = "berprogram"
+
+[[entri]]
+repo = "fahniazz/claude-shorts-skills"
 kategori = "berprogram"
 
 [[entri]]
@@ -1541,6 +1567,26 @@ repo = "AbdullahNaveed/ai-shorts-generator"
 kategori = "jana"
 
 [[entri]]
+repo = "sirioberati/ai-filmmaking-camera-control-seedance-2-5"
+kategori = "jana"
+
+[[entri]]
+repo = "lumtekvn/lumreels"
+kategori = "jana"
+
+[[entri]]
+repo = "omnimux-ai/omnimux-client"
+kategori = "jana"
+
+[[entri]]
+repo = "Vancci-sloth/Sloth"
+kategori = "jana"
+
+[[entri]]
+repo = "mrbizarro/Phosphene"
+kategori = "jana"
+
+[[entri]]
 repo = "givemotion/givemotion"
 kategori = "berprogram"
 
@@ -1617,6 +1663,10 @@ repo = "Win-Hao/code-video"
 kategori = "berprogram"
 
 [[entri]]
+repo = "deenukhan/animation-styles"
+kategori = "berprogram"
+
+[[entri]]
 repo = "Anil-matcha/AI-B-roll"
 kategori = "automasi"
 
@@ -1637,7 +1687,27 @@ repo = "Robelob/Ambar-AI-Video-Editor-Plugin-For-Premiere-Pro"
 kategori = "automasi"
 
 [[entri]]
+repo = "Xiangyu-CAS/ReaCut"
+kategori = "automasi"
+
+[[entri]]
+repo = "1mrnewton/cutlass"
+kategori = "automasi"
+
+[[entri]]
+repo = "TensaikunYT/SnippStudio"
+kategori = "automasi"
+
+[[entri]]
 repo = "samolubukun/NovaClip"
+kategori = "klip"
+
+[[entri]]
+repo = "mutonby/openshorts"
+kategori = "klip"
+
+[[entri]]
+repo = "Aashish-po/clip-grid"
 kategori = "klip"
 
 [[entri]]
