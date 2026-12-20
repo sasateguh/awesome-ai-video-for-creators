@@ -140,6 +140,7 @@
 - [6missedcalls/video-editing-skill](https://github.com/6missedcalls/video-editing-skill) - ★ 50+ · MIT · 2026-02 — Video editing skill for OpenClaw, Claude Code, and Codex — trim, jump cut, caption (Hormozi/standard/minimal), text overlay, and speed change videos using natural language. Pure Bash + FFmpeg + Whisper. Used and tested with OpenClaw.
 - [Robelob/Ambar-AI-Video-Editor-Plugin-For-Premiere-Pro](https://github.com/Robelob/Ambar-AI-Video-Editor-Plugin-For-Premiere-Pro) - ★ 20+ · no license · 2026-05 — Premiere Pro UXP+CEP plugin that uses Whisper + LLMs to auto-edit talking-head videos. No cloud uploads.
 - [leeyc09/Silence-Cutter](https://github.com/leeyc09/Silence-Cutter) - ★ 20+ · Apache-2.0 · 2026-03 — Silenci — AI-powered silence removal & subtitle generator for Final Cut Pro. macOS native app, Qwen3-ASR + MLX, 100% local & free.
+- [ReMynd](https://remyndai.com) - macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 
 ## Reframing
 
